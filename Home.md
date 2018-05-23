@@ -14,7 +14,7 @@ This plugin adds a time picker modeled after the stock clock app in Android 4.4 
 `<input type="time">`
 
 ### With Custom Options:
-**In the <head>:**
+**In the "head":**
 
 `<script src="jquery-1.11.1.min.js"></script>`
 `<script src="KitKatClock.min.js"></script>`
@@ -27,7 +27,7 @@ This plugin adds a time picker modeled after the stock clock app in Android 4.4 
 `</script>`
 
 
-**In the <body>:**
+**In the "body":**
 
 `<input type="text" class="timepicker">`
 
