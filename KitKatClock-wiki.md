@@ -1,44 +1,44 @@
-**Welcome to the KitKatClock wiki!**
-KitKat Clock jQuery Plugin
-Bryan Iddings
+# **Welcome to the KitKatClock wiki!**
+### KitKat Clock jQuery Plugin By Bryan Iddings
 
-**About:**
-Current Version - 0.4.1
+## About:
 This plugin adds a time picker modeled after the stock clock app in Android 4.4 "KitKat". It allows the user to select the time from a clock-like interface. The widget has been optimized for both mouse based, and touchscreen devices.
 
-**To implement the code:**
+## To implement the code:
 
-With Default Options:
+### With Default Options:
 `<input type="text" data-role="time">`
 
 -Or-
 
 `<input type="time">`
 
-With Custom Options:
-In the <head>:
+### With Custom Options:
+**In the <head>:**
 
-`<script src="jquery-1.11.1.min.js"></script>
-<script src="KitKatClock.min.js"></script>
-<script>
-	$(function(){
-		$(".timepicker").kitkatclock({
-			//options here
-		});
-	});
-</script>`
+`<script src="jquery-1.11.1.min.js"></script>`
+`<script src="KitKatClock.min.js"></script>`
+`<script>`
+	`$(function(){`
+		`$(".timepicker").kitkatclock({`
+			`//options here`
+		`});`
+	`});`
+`</script>`
 
 
-In the <body>:
+**In the <body>:**
+
 `<input type="text" class="timepicker">`
 
 To prevent the degradation of elements with data-role="time", insert the following after the plugin is loaded:
-`<script>
-	$().kitkatclock.noDegrade();
-</script>`
+
+`<script>`
+	`$().kitkatclock.noDegrade();`
+`</script>`
 
 
-**Available Options:**
+## Available Options:
 size - rendered width of the clock (default: 350px)
 fontSize - font size used for everything but am/pm buttons (default: 40px)
 fontFamily - font family used for entire clock (default: 'Verdana, sans-serif')
